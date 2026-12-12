@@ -90,4 +90,7 @@ exploratory analysis, model training, and evaluation.
 - Add automated tests and a CI workflow.
 
 ## Author
-Add your name, LinkedIn URL, and contact details here.
+Nikita Ghatol, 
+
+Github link - https://github.com/Nikita-Ghatol
+Linkedin Url - https://www.linkedin.com/in/nikita-ghatol-205b28343.
