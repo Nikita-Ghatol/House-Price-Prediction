@@ -91,6 +91,5 @@ exploratory analysis, model training, and evaluation.
 
 ## Author
 Nikita Ghatol, 
-
-Github link - https://github.com/Nikita-Ghatol
+Github link - https://github.com/Nikita-Ghatol,
 Linkedin Url - https://www.linkedin.com/in/nikita-ghatol-205b28343.
